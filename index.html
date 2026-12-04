@@ -114,7 +114,7 @@
   <div class="wrap">
     <div class="card">
       <h3 style="margin-top:0">The clock: high-risk obligations land 2 December 2027</h3>
-      <p>Under the Digital Omnibus delay, stand-alone high-risk obligations under the EU AI Act move to 2 December 2027 (product-embedded systems to 2 August 2028). That is a window, not a reprieve: record-keeping, oversight, and evidence habits take time to build, and a system that starts gathering verifiable evidence now is the one that can show its work when the date arrives.</p>
+      <p>Under the Digital Omnibus delay, stand-alone high-risk obligations under the EU AI Act move to 2 December 2027 (product-embedded systems to 2 August 2028) — dates current as of this page's publication date; applicable dates and implementation details should be confirmed for the specific system and use case. That is a window, not a reprieve: record-keeping, oversight, and evidence habits take time to build, and a system that starts gathering verifiable evidence now is the one that can show its work when the date arrives.</p>
     </div>
   </div>
 </section>
@@ -122,12 +122,12 @@
 <section id="article12" style="padding-top:0">
   <div class="wrap">
     <div class="eyebrow">What the regulation actually requires</div>
-    <h2>Article 12: the log is the law.</h2>
+    <h2>Article 12: the log is required.</h2>
     <div class="quote">
       <p>“High-risk AI systems shall technically allow for the automatic recording of events (logs) over the lifetime of the system.”<br><span style="color:#94a3b8;font-size:14px">— Article 12(1), Regulation (EU) 2024/1689 (the EU AI Act)</span></p>
     </div>
     <p>Those logs must support three things: identifying situations where the system may present a risk or undergo a substantial modification; post-market monitoring (Article 72); and the deployer's own monitoring of the system (Article 26(5)). Deployers must keep the logs for at least six months where they are under their control (Article 26(6)). Article 13 adds that the system must be sufficiently transparent for a deployer to interpret its output and use it appropriately.</p>
-    <p><strong style="color:#fff">Here is the gap IL² closes:</strong> the Act requires logs. It does not require them to be tamper-evident, hash-chained, or independently verifiable — and an ordinary log file can be edited, truncated, or rewritten without anyone knowing. IL² adds exactly that: the same record, made tamper-evident and replayable offline by a reviewer who was never in the room. The regulation asks for a log. We give you a log nobody can quietly rewrite.</p>
+    <p><strong style="color:#fff">Here is the gap IL² closes:</strong> the Act requires logs. It does not specify a mechanism — such as hash-chaining — for proving a log is complete and unaltered, and it does not require the log to be independently verifiable. An ordinary log file can be edited, truncated, or rewritten without anyone knowing. IL² adds exactly that: the same record, made tamper-evident and replayable offline by a reviewer who was never in the room. The regulation asks for a log. We give you a log designed so a quiet rewrite shows up on replay.</p>
   </div>
 </section>
 
@@ -181,9 +181,9 @@
   <div class="wrap">
     <div class="eyebrow">What you get</div>
     <h2>A signed IL² certificate — for a defined scope and test window.</h2>
-    <p>Depending on the engagement, the output is an <strong style="color:#fff">AI governance evidence report</strong>, an <strong style="color:#fff">EU AI Act readiness report</strong>, a <strong style="color:#fff">control-assurance report</strong>, a <strong style="color:#fff">technical evidence package</strong>, an <strong style="color:#fff">independent evidence review</strong>, or a <strong style="color:#fff">vendor assurance package</strong>.</p>
+    <p>Depending on the engagement, the output is an <strong style="color:#fff">AI governance evidence report</strong>, an <strong style="color:#fff">EU AI Act readiness report</strong>, a <strong style="color:#fff">control-assurance report</strong>, a <strong style="color:#fff">technical evidence package</strong>, an <strong style="color:#fff">IL² evidence review</strong>, or a <strong style="color:#fff">vendor assurance package</strong>.</p>
     <p>Each is delivered as a signed IL² certificate for the defined scope and test window. A signed IL² certificate confirms that the specified evidence package was reviewed against the declared test scope. It is not an EU conformity certificate and does not by itself establish legal compliance.</p>
-    <p>Reviewers can verify the evidence offline and identify what was tested, what passed, what failed, and what remains outside the system's observable boundary. Verifying a bundle offline is free — anyone can check whether the record is intact. What the signed certificate adds is independent review: IL² examines the evidence package against the declared scope and signs the result. A self-check shows the bundle wasn't altered; a signed IL² certificate shows an independent party reviewed it and stands behind the findings. That independent review is the paid service.</p>
+    <p>Reviewers can verify the evidence offline and identify what was tested, what passed, what failed, and what remains outside the system's observable boundary. Verifying a bundle offline is free — anyone can check whether the record is intact. What the signed certificate adds is an IL² review: IL² examines the evidence package against the declared scope and signs the result. A self-check shows the bundle wasn't altered; a signed IL² certificate shows IL² reviewed it and stands behind the findings. That IL² review is the paid service.</p>
     <p>One audit record, usable in any jurisdiction: the same evidence package serves EU review, customer diligence, and internal governance — the record doesn't change, the reviewer's requirements do.</p>
   </div>
 </section>
@@ -196,7 +196,7 @@
       <p>IL² does not itself establish legal compliance, replace a provider's obligations under applicable EU law, or substitute for legal advice, conformity assessment, notified-body review, technical documentation, risk management, human oversight, or post-market monitoring. It provides technical controls and evidence that may support those activities. The relevance of each control depends on the system's role, risk classification, intended purpose, deployment, and applicable requirements.</p>
     </div>
     <div class="quote">
-      <p><strong>What we do guarantee:</strong> every interaction that passes through the governed boundary is recorded in the tamper-evident ledger — and any gap in that record is detectable on replay. That is what auditability means: not that the AI is perfect, but that what it did is on the record, pretty much all of it, and nothing in the record can be altered without the alteration showing.</p>
+      <p><strong>What auditability means here:</strong> interactions that pass through the governed boundary are recorded in a tamper-evident ledger, and a gap or alteration in a supplied bundle is designed to be detected on replay, within the declared boundary and test window. Auditability here doesn't mean the AI is perfect. It means what it did is on the record, and changes to that record leave evidence.</p>
     </div>
     <p class="note">We do not claim IL² makes your AI product EU compliant, guarantees EU AI Act compliance, certifies your AI system, ensures regulatory approval, proves your AI is safe, proves your AI decisions are correct, automatically satisfies the EU AI Act, or provides official EU certification.</p>
   </div>
